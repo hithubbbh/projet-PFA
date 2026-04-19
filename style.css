@@ -1,0 +1,27 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2C7DA0;
+    padding: 15px 30px;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+}
+
+.nav-left a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-left a:hover {
+    color: #A9D6E5;
+}
+
+.user {
+    font-weight: bold;
+    color: white;
+}
